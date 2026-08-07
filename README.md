@@ -4,9 +4,9 @@ Un centro de datos requiere un nuevo motor de filtrado e inspección para su inf
 
 #### **⚙️ Datos necesarios y obligatorios a completar.**
 
-* **APELLIDO, NOMBRE**:  
-* **COMISIÓN**:  
-* **DNI**:
+* **APELLIDO, NOMBRE**:  Fabrizio Picasso
+* **COMISIÓN**:  3
+* **DNI**: 47085663
 
 #### **📝 Consideraciones Iniciales y Criterio de Evaluación.**
 
