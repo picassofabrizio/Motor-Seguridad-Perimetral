@@ -6,8 +6,8 @@ import org.junit.jupiter.api.Test;
 
 public class PaqueteRedTest {
     @Test
-    public void unaAlertaSeCreaConSusValoresCorrectamente() {
-        assertTrue(true);
+    public void testPaqueteRed() {
+        PaqueteRed paquete = new PaqueteRed();
+        assertTrue(paquete instanceof PaqueteRed);
     }
-
 }
