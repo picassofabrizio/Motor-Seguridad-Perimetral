@@ -10,7 +10,7 @@ public abstract class MotorDeInspeccion {
     private ArrayList<Integer> IPsOrigen;
     private IPoliticasDeFiltrado politica;
     private PaqueteRed paquete;
-    private ArrayList<IObserver> sistemasInteresados;
+    protected ArrayList<IObserver> sistemasInteresados = new ArrayList<>();
 
     public void agregarSistemaInteresado(IObserver sistema) {
         sistemasInteresados.add(sistema);

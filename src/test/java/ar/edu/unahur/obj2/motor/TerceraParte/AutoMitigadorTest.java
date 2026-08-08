@@ -10,8 +10,8 @@ public class AutoMitigadorTest {
     @Test
     void testAgregarIPListaNegraTemporal() {
         PaqueteRed paquete = new PaqueteRed();
-        paquete.setIPOrigen(123);
-        paquete.setIPDestino(555);
+        paquete.setIPOrigen(124);
+        paquete.setIPDestino(565);
         paquete.setPuerto(8080);
         MotorInterno motor = new MotorInterno();
         motor.setTokenDeConfianza(123);
@@ -30,7 +30,7 @@ public class AutoMitigadorTest {
         paquete.setIPDestino(555);
         paquete.setPuerto(8080);
         MotorInterno motor = new MotorInterno();
-        motor.setTokenDeConfianza(123);
+        motor.setTokenDeConfianza(143);
         motor.InspeccionProfunda(paquete);
         IObserver consola = new ConsolaDeAuditoria();
         IObserver mitigador = new AutoMitigador();  
@@ -43,10 +43,10 @@ public class AutoMitigadorTest {
     void testGetListaNegraTemporal() {
         PaqueteRed paquete = new PaqueteRed();
         paquete.setIPOrigen(123);
-        paquete.setIPDestino(555);
-        paquete.setPuerto(8080);
+        paquete.setIPDestino(585);
+        paquete.setPuerto(8880);
         MotorInterno motor = new MotorInterno();
-        motor.setTokenDeConfianza(123);
+        motor.setTokenDeConfianza(126);
         motor.InspeccionProfunda(paquete);
         IObserver consola = new ConsolaDeAuditoria();
         IObserver mitigador = new AutoMitigador();  
