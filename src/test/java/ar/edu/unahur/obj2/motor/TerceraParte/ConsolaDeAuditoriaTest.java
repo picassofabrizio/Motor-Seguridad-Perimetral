@@ -3,6 +3,8 @@ package ar.edu.unahur.obj2.motor.TerceraParte;
 import org.junit.jupiter.api.Test;
 
 import ar.edu.unahur.obj2.motor.PaqueteRed;
+import ar.edu.unahur.obj2.motor.PrimeraParte.BloqueoPorIP;
+import ar.edu.unahur.obj2.motor.PrimeraParte.IPoliticasDeFiltrado;
 import ar.edu.unahur.obj2.motor.SegundaParte.MotorDeInspeccion;
 import ar.edu.unahur.obj2.motor.SegundaParte.MotorFrontera;
 import ar.edu.unahur.obj2.motor.SegundaParte.MotorInterno;
@@ -19,6 +21,9 @@ public class ConsolaDeAuditoriaTest {
         motor.setPaquete(paquete);
         IObserver consola = new ConsolaDeAuditoria();
         motor.agregarSistemaInteresado(consola);
+        motor.setPaquete(paquete);
+        IPoliticasDeFiltrado politica = new BloqueoPorIP();
+        motor.setPolitica(politica);
         motor.aprobacion();
     }
 }
